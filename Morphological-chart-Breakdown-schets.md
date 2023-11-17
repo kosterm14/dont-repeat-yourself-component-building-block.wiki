@@ -15,6 +15,6 @@ Ik heb meerdere opties weergegeven in de chart en de gekozen route aangegeven me
 
 ## Breakdown schets
 
-![image](https://github.com/kosterm14/dont-repeat-yourself-component-building-block/assets/61830362/29c6792c-f3bf-4891-92d8-d4bb7a1aa829)
+![image](https://github.com/kosterm14/dont-repeat-yourself-component-building-block/assets/61830362/239306c5-9144-431e-8aba-9caaf54b15a6)
 
 Van deze gekozen route heb ik daarna een breakdown schets gemaakt waarin aangeven is wat de bijpassende HTML en CSS onderdelen zijn.
