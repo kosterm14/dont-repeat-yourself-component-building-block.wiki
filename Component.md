@@ -22,4 +22,4 @@ Hierna kon ik het component inladen door
 
 te schrijven hieronder.
 
-Dit zorgt ervoor dat alle code die in mijn component zit ingeladen wordt op deze plek.
+Dit zorgt ervoor dat alle code die in mijn homepage component zit ingeladen wordt op deze plek.
