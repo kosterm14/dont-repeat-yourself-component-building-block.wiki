@@ -23,3 +23,8 @@ Hierna kon ik het component inladen door
 te schrijven hieronder.
 
 Dit zorgt ervoor dat alle code die in mijn homepage component zit ingeladen wordt op deze plek.
+
+<img src= "https://github.com/kosterm14/dont-repeat-yourself-component-building-block/assets/61830362/479f0fd7-c9e8-41a2-b9b2-25bc83a67c3d" width= 20%>
+
+
+
