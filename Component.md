@@ -20,4 +20,6 @@ Hierna kon ik het component inladen door
 
 ```<Homepage />```
 
-te schrijven hieronder
+te schrijven hieronder.
+
+Dit zorgt ervoor dat alle code die in mijn component zit ingeladen wordt op deze plek.
